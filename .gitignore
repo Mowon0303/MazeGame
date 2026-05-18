@@ -1,0 +1,9 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+MazeGame
+/build/
+/bin/
+.DS_Store
+*.swp
